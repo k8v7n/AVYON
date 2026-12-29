@@ -14,7 +14,7 @@
 
 | Platform | Version | Interface | Built with | License |
 |---|---|---|---|---|
-| Windows 10 and 11, 64-bit | 5.0.0 | Spanish | Electron, WebGL, C# | [All rights reserved](LICENSE) |
+| Windows 10 and 11, 64-bit | 5.1.0 | Spanish | Electron, WebGL, C# | [All rights reserved](LICENSE) |
 
 AVYON picks up the song playing in Spotify, Apple Music, YouTube Music, SoundCloud or any other app that uses the Windows media controls. There is nothing to connect and no account to sign in to. It also plays your own music files.
 
@@ -28,6 +28,7 @@ AVYON picks up the song playing in Spotify, Apple Music, YouTube Music, SoundClo
 Music on a PC is spread across several apps, each with its own window, and none of them does much with the rest of your screen. AVYON puts one player on top of all of them.
 
 - **One set of controls.** The same player, shortcuts, history and statistics, whichever app the music comes from.
+- **The background moves with the music.** Bass swells it, every drum sends a wave of light through it, and a quiet verse calms it down. It follows the actual sound, not a loop.
 - **The room changes with the song.** Colours are taken from the album cover and spread to the player, the screen edges and the desktop wallpaper.
 - **Your listening stays yours.** History and statistics are stored on your computer. There is no AVYON server.
 
@@ -49,7 +50,7 @@ The progress bar is the waveform of the song itself. For your own files it is me
 | **Dunes** | **Swarm** |
 | <img src="docs/media/stage-dunes.webp" alt="Dunes scene with synced lyrics"> | <img src="docs/media/stage-swarm.webp" alt="Swarm scene with a centred cover"> |
 
-Five generative scenes react to the music, and a sixth, Calm, leaves only the light. Lyrics follow the song line by line, or word by word. When the lyrics do not include the timing of each word, AVYON estimates it.
+Five generative scenes react to the music, and a sixth option leaves only the reactive background. If a song in your library has its own video file, the stage plays it behind the controls instead. Lyrics follow the song line by line, or word by word. When the lyrics do not include the timing of each word, AVYON estimates it.
 
 ### Everything else, in one window
 
@@ -64,8 +65,8 @@ Five generative scenes react to the music, and a sixth, Calm, leaves only the li
 | **Playback** | Play, pause, seek, shuffle, repeat, system volume, sleep timer and global shortcuts |
 | **Adaptive Glass** | Five visual modes, seven colour themes and controls for transparency, blur, light and reaction to the music |
 | **Screen edges** | Four styles of light around the display, on the monitors you choose, hidden during full-screen games and videos |
-| **Desktop wallpaper** | Four animated styles behind the desktop icons |
-| **Lyrics** | Timed lyrics from your files or from LRCLIB, on the stage, in the player or floating over the desktop, with adjustable timing |
+| **Desktop wallpaper** | Five animated styles behind the desktop icons |
+| **Lyrics** | Timed lyrics from your files or from LRCLIB, on the stage, in the player or floating over the desktop, with one button to show or hide them and adjustable timing |
 | **Library** | Albums, artists, playlists, queue, duplicate finder and corrections that never touch the original files |
 | **Automatic playlists** | For this hour, on repeat, forgotten favourites and not yet played |
 | **Sound** | Ten-band equalizer with presets, bass, volume levelling, stereo width, virtual speakers and reverb |

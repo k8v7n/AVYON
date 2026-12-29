@@ -35,6 +35,9 @@ The state always comes from the real player: the audio element for your files, o
 ## Graphics
 
 - **Scenes** are procedural and written directly in WebGL 2, without models or a 3D library.
+- **The ear** (`pulse.js`) analyses the system output about 60 times a second, in memory only. It gives bass, middle, treble, overall energy and hits, all relative to the song's recent peak, so it works at any volume. A hit is a sudden rise in the bass, or in the middle if there are no drums. If an app keeps its sound from being captured, the light drifts calmly; no beat is ever invented.
+- **The reactive background** (`field.js`) turns those values into a cloth of light in the cover's colours. Its brightness is capped so that white text stays readable on any cover. It stops drawing when the music pauses or the window is hidden.
+- **Video mode** (`film.js`) plays the user's own video file under the same canvas, which then paints only a rim of light and the passing waves.
 - **Light** for the player, screen edges and wallpaper uses WebGL. Shaders compile in the background when the graphics driver supports it, so opening a window does not freeze it.
 - **Refraction** at the edge of the glass uses an SVG displacement map.
 - **Quality** goes down automatically when frames arrive late.
@@ -53,6 +56,6 @@ Everything is stored in `%APPDATA%\AVYON` as JSON files, plus a folder of covers
 ## Quality checks
 
 - Logic tests cover lyrics parsing, colours, queue, playlists and playback state.
-- Application tests drive the real program: controls, an external app that hangs on purpose, library, sound, window, scenes and data migration. They also ask Windows which element is under each button.
+- Application tests drive the real program: controls, an external app that hangs on purpose, library, sound, window, scenes, reactive background, lyrics button, video and data migration. They also ask Windows which element is under each button.
 
 Tests are run on one development computer with Windows 11. Other hardware and Windows 10 have not been verified yet.

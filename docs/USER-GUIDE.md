@@ -6,6 +6,7 @@ The interface of AVYON is in Spanish. This guide gives each name as it appears o
 - [Floating player](#floating-player)
 - [Main window](#main-window)
 - [Your own music](#your-own-music)
+- [Reactive background and video](#reactive-background-and-video)
 - [Lyrics](#lyrics)
 - [Settings](#settings)
 - [Shortcuts](#shortcuts)
@@ -26,7 +27,7 @@ AVYON is portable: there is no installer.
 Each version comes with a `.sha256` file that contains its fingerprint. To compare it, open PowerShell in your downloads folder and run:
 
 ```powershell
-Get-FileHash .\AVYON-5.0.0-windows-x64.zip
+Get-FileHash .\AVYON-5.1.0-windows-x64.zip
 ```
 
 The result must match the one in the `.sha256` file. Capital letters make no difference.
@@ -66,9 +67,19 @@ The search box looks for songs online. A result opens in the music service you h
 
 Supported extensions: `mp3`, `m4a`, `aac`, `flac`, `wav`, `ogg` and `opus`.
 
+## Reactive background and video
+
+The background uses the colours of the cover and follows what the computer is playing, from any app. **Reacción a la música** (Reaction to music), in **Configuración**, sets how strongly. The **Ritmo** (Rhythm) style brings the same background to the desktop wallpaper.
+
+A song in your library can have its own video as background: save it in the same folder and with the same name (`Song.mp3` and `Song.mp4`), or right-click the song and choose **Elegir vídeo de fondo…** (Choose background video). MP4, M4V, WebM and MOV files work if their format is one that browsers play, such as H.264. The video plays muted and in step with the song. Songs without a video keep the reactive background.
+
+Videos from Spotify cannot be used: Spotify does not offer them to other apps, and its developer policy forbids synchronizing its music with video.
+
 ## Lyrics
 
 AVYON uses the lyrics inside the file if there are any, and searches LRCLIB if not. If they are early or late, adjust them with the − and + buttons on the stage. AVYON remembers the adjustment for that song.
+
+The button with a speech bubble and a note, next to the volume, shows or hides all lyrics. When they are hidden, the cover takes their place. In **Configuración**, **Letras**, you can keep them off the desktop; the floating player then shows the line being sung.
 
 The translate button copies the lyrics and opens Google Translate in your browser. Paste them there.
 
@@ -77,12 +88,12 @@ The translate button copies the lyrics and opens Google Translate in your browse
 | Group | Options |
 |---|---|
 | **Adaptive Glass** | Visual mode, colours, intensity, transparency, blur, light, reaction to the music |
-| **Visualizadores** | Change scene with each song, strength, speed, word-by-word lyrics |
+| **Visualizadores** | Change scene with each song, use the song's video as background, strength, speed, word-by-word lyrics |
 | **Reproductor flotante** (Floating player) | Design, size, always on top, song notifications, sleep timer |
 | **Luz en los bordes** (Edge light) | Style, width, intensity, monitors, hide in full screen |
 | **Fondo de escritorio** (Wallpaper) | Style and brightness |
-| **Letras en pantalla** (On-screen lyrics) | Position, size, timing |
-| **Sistema** (System) | Music service, welcome screen, start with Windows, battery saver, learning and erasing data |
+| **Letras** (Lyrics) | Show or hide, desktop lyrics, position, size, timing |
+| **Sistema** (System) | Music service, welcome screen and its length, start with Windows, battery saver, learning and erasing data |
 | **Atajos** (Shortcuts) | Turn global shortcuts on or off |
 
 ## Shortcuts

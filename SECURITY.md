@@ -24,5 +24,5 @@ Please allow a reasonable time for a fix before publishing details.
 
 ## Known limits
 
-- Builds are not code-signed. Only run copies received directly from the author.
-- AVYON does not update itself.
+- Builds are not code-signed. Download AVYON only from the [Releases page](https://github.com/k8v7n/AVYON/releases/latest) and, if in doubt, [check the file](docs/USER-GUIDE.md#check-the-download).
+- AVYON does not update itself. New versions are announced on the Releases page.

@@ -13,13 +13,23 @@ The interface of AVYON is in Spanish. This guide gives each name as it appears o
 
 ## Install, update and remove
 
-AVYON is portable: there is no installer. Public downloads are not available yet; these steps are for builds received from the author.
+AVYON is portable: there is no installer.
 
 | To… | Do this |
 |---|---|
-| Install | Copy the `AVYON-win32-x64` folder to your computer and open `AVYON.exe` |
-| Update | Quit AVYON and replace the folder with the new one. Your data is stored elsewhere and is kept |
+| Install | Download the ZIP from the [Releases page](https://github.com/k8v7n/AVYON/releases/latest), right-click it, choose **Extract all** and open `AVYON.exe` |
+| Update | Quit AVYON, download the new version and replace the folder. Your data is stored elsewhere and is kept |
 | Remove | Turn off **Abrir AVYON al iniciar Windows** (start with Windows), quit AVYON and delete the folder. To erase your data too, delete `%APPDATA%\AVYON` |
+
+### Check the download
+
+Each version comes with a `.sha256` file that contains its fingerprint. To compare it, open PowerShell in your downloads folder and run:
+
+```powershell
+Get-FileHash .\AVYON-5.0.0-windows-x64.zip
+```
+
+The result must match the one in the `.sha256` file. Capital letters make no difference.
 
 ## Floating player
 
@@ -103,7 +113,8 @@ In the main window:
 
 | Problem | Try this |
 |---|---|
-| Windows warns before opening AVYON | The build is not signed. Continue only if you received it from the author |
+| Windows warns before opening AVYON | AVYON is not signed yet. If you downloaded it from the official Releases page and decide to trust it, choose **More info** and **Run anyway** |
+| AVYON does not open, or files are missing | Extract the whole ZIP first. It does not run from inside it |
 | AVYON does not see the song | Check that the song appears in the Windows volume panel. If not, that app does not share it with Windows |
 | It follows the wrong app | Choose the app from the button at the top left of the player |
 | A shortcut does nothing | Another program may use it. **Atajos** shows which ones are taken |

@@ -9,12 +9,14 @@ Copyright (c) 2026 Kevin Alfredo. All rights reserved.
    components listed in THIRD-PARTY-NOTICES.md are excluded from the Work and
    remain under their own licenses.
 
-2. No license granted
-   This is not open source software. The Work being visible does not grant any
-   license or right to it, whether express, implied or by any other means.
+2. No open source license
+   This is not open source software. Except for the limited permissions in
+   section 4, no license or right to the Work is granted, whether express,
+   implied or by any other means.
 
 3. What requires permission
-   Without the prior written permission of the Author, you may not:
+   Except as stated in section 4, without the prior written permission of the
+   Author you may not:
    a) copy, reproduce, publish or redistribute the Work, in whole or in part;
    b) modify, translate or create derivative works from it;
    c) sell, rent, sublicense or otherwise use it commercially;
@@ -29,10 +31,13 @@ Copyright (c) 2026 Kevin Alfredo. All rights reserved.
       and only to the extent those terms require.
    b) You may link to this repository and quote brief excerpts or show its
       screenshots to review or report on AVYON, crediting Kevin Alfredo.
-   c) If the Author gives you a compiled version of AVYON, you may run it for
-      personal, non-commercial use on devices you control. You may not
-      redistribute it. The Author may end this permission if you breach these
-      terms.
+   c) You may download the compiled version of AVYON from the Releases page of
+      the Author's official repository, or receive it from the Author, and run
+      it free of charge for personal, non-commercial use on devices you
+      control. You may not redistribute it, host it elsewhere, or decompile,
+      reverse engineer or extract its source code, except where applicable law
+      allows this despite any agreement to the contrary. This permission ends
+      if you breach these terms.
 
 5. Feedback
    If you send ideas, suggestions or bug reports, the Author may use them

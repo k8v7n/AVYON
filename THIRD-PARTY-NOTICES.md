@@ -6,7 +6,7 @@ AVYON is proprietary software by Kevin Alfredo. It includes or relies on the com
 
 | Component | Version | License |
 |---|---|---|
-| Electron, with Chromium and Node.js | 45.8.2 | MIT, and the licenses listed in `LICENSES.chromium.html` inside each build |
+| Electron, with Chromium and Node.js | 45.8.2 | MIT, and the licenses in `LICENSE.electron.txt` and `LICENSES.chromium.html` inside each build |
 | Google Sans Flex (typeface) | | SIL Open Font License 1.1 |
 | Material Symbols (interface icons) | | Apache-2.0 |
 | @borewit/text-codec | 1.0.0 | MIT |
@@ -25,6 +25,7 @@ The packages come from the public npm registry. Each build includes their licens
 | Component | License |
 |---|---|
 | @electron/packager | BSD-2-Clause |
+| esbuild | MIT |
 
 ## Online services
 

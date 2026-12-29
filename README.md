@@ -5,6 +5,10 @@
 <h3 align="center">A desktop music player for Windows that follows whatever is playing<br>and lights up your screen with it.</h3>
 
 <p align="center">
+  <a href="https://github.com/k8v7n/AVYON/releases/latest"><b>Download for Windows</b></a>
+</p>
+
+<p align="center">
   <a href="#why-avyon">Why AVYON</a> &nbsp;&nbsp; <a href="#features">Features</a> &nbsp;&nbsp; <a href="#how-it-works">How it works</a> &nbsp;&nbsp; <a href="#getting-started">Getting started</a> &nbsp;&nbsp; <a href="#security-and-privacy">Privacy</a> &nbsp;&nbsp; <a href="#roadmap">Roadmap</a>
 </p>
 
@@ -94,21 +98,24 @@ More detail in [Architecture](docs/ARCHITECTURE.md).
 
 ## Getting started
 
-> [!IMPORTANT]
-> AVYON is not available for public download yet. This section applies to people who have received a build from the author.
+**[Download the latest version](https://github.com/k8v7n/AVYON/releases/latest)**, free for personal, non-commercial use.
 
 **Requirements**
 
 - Windows 10 or 11, 64-bit. Development and testing are done on Windows 11.
+- About 400 MB of free disk space.
 - A graphics card with WebGL support. Without it, AVYON falls back to simpler visuals.
 - An internet connection for online lyrics, search and artist information. Everything else works offline.
 
 **First run**
 
-1. Copy the `AVYON-win32-x64` folder anywhere on your computer. There is no installer.
-2. Open `AVYON.exe`. The build is not code-signed, so Windows may show a warning.
+1. Download the ZIP file, right-click it and choose **Extract all**. There is no installer.
+2. Open `AVYON.exe` in the extracted folder.
 3. Play a song in any music app. AVYON finds it on its own.
 4. To use your own music, drag a folder onto the main window. MP3, M4A, AAC, FLAC, WAV, OGG and Opus files are supported.
+
+> [!NOTE]
+> AVYON is not code-signed yet, so Windows may say it protected your PC. Download it only from this repository. If you decide to trust it, choose **More info** and then **Run anyway**. You can [check the file](docs/USER-GUIDE.md#check-the-download) first.
 
 **Shortcuts, anywhere in Windows**
 
@@ -188,6 +195,6 @@ AVYON is designed, developed and owned by **Kevin Alfredo**.
 
 For permissions, press or business enquiries, open an [issue](../../issues) without confidential details and the author will arrange a private channel.
 
-Copyright © 2026 Kevin Alfredo. All rights reserved. You may view this repository on GitHub, but copying, modifying, redistributing or reusing its contents requires prior written permission. See [LICENSE](LICENSE).
+Copyright © 2026 Kevin Alfredo. All rights reserved. You may view this repository on GitHub, and use the official download for personal, non-commercial purposes. Copying, modifying, redistributing or reusing its contents requires prior written permission. See [LICENSE](LICENSE).
 
 <sub>Spotify, Apple Music, iTunes, YouTube Music, SoundCloud, Amazon Music, Windows and other names are trademarks of their owners. AVYON is an independent project and is not affiliated with or endorsed by them.</sub>

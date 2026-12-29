@@ -7,7 +7,7 @@ AVYON is proprietary software developed by Kevin Alfredo. Code contributions are
 Check the existing [issues](../../issues) first, then open one with:
 
 - what you did, what you expected and what happened;
-- your AVYON and Windows versions;
+- your AVYON and Windows versions (the ZIP file name contains the AVYON version);
 - the app that was playing the music, if any;
 - a screenshot, after removing personal information.
 
